@@ -1,6 +1,6 @@
 # Flint Homebrew tap
 
-Official Homebrew packages for [Flint Pay](https://withflintpay.com).
+Official Homebrew packages for [Flint Pay](https://withflintpay.com/?ref=github-homebrew-tap).
 
 ## Install the CLI
 
